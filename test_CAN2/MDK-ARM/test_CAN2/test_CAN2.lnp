@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"test_can2\startup_stm32f103xb.o"
+"test_can2\main.o"
+"test_can2\stm32f1xx_it.o"
+"test_can2\stm32f1xx_hal_msp.o"
+"test_can2\stm32f1xx_hal_gpio_ex.o"
+"test_can2\stm32f1xx_hal_can.o"
+"test_can2\stm32f1xx_hal.o"
+"test_can2\stm32f1xx_hal_rcc.o"
+"test_can2\stm32f1xx_hal_rcc_ex.o"
+"test_can2\stm32f1xx_hal_gpio.o"
+"test_can2\stm32f1xx_hal_dma.o"
+"test_can2\stm32f1xx_hal_cortex.o"
+"test_can2\stm32f1xx_hal_pwr.o"
+"test_can2\stm32f1xx_hal_flash.o"
+"test_can2\stm32f1xx_hal_flash_ex.o"
+"test_can2\stm32f1xx_hal_exti.o"
+"test_can2\stm32f1xx_hal_tim.o"
+"test_can2\stm32f1xx_hal_tim_ex.o"
+"test_can2\system_stm32f1xx.o"
+"test_can2\ajsr04m.o"
+--strict --scatter "test_CAN2\test_CAN2.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "test_CAN2.map" -o test_CAN2\test_CAN2.axf
